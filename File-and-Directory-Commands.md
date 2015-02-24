@@ -2,7 +2,7 @@
 
 This page contains information regarding *blah blah blah*
 
-### Commands ###
+### General Commands ###
 
 | Command                    	| Explanation                                                                                                    	|
 |--------------------------------------	|-----------------------------------------------------------------------------------------------	|
@@ -19,3 +19,11 @@ This page contains information regarding *blah blah blah*
 | cd dirname                 	| Changes the current working directory to dirname                                                               	|
 | pwd                        	| Prints the current working directory                                                                           	|
 | grep pattern filename      	| Searches a particular file (or multiple), for the selected patter                                              	|
+
+### (un)Compress Files ###
+| Command                                	| Explanation                                                                                                                                                             	|
+|----------------------------------------	|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
+| gzip filename                          	| Compresses only ONE file                                                                                                                                                	|
+| gunzip filename                        	| Uncompress a file compressed by gzip command.                                                                                                                           	|
+| tar -zcvf compressedDir.tar.gz dirName 	| Compesses/zips an entire directory. -c creates, -z cemporess, -v lists the files that have been added to the archive, -f store the 'archive name' (compressDir.tar.gz). 	|
+| tar -zxvf compressedDir -zxvf          	| This will extract all files from the tar. -x extracts                                                                                                                   	|
