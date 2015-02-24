@@ -5,7 +5,7 @@ This page contains information regarding *blah blah blah*
 ### Commands ###
 
 | Command                    	| Explanation                                                                                                    	|
-|--------------------------------------	|----------------------------------------------------------------------------------------------------------------	|
+|--------------------------------------	|-----------------------------------------------------------------------------------------------	|
 | ls                         	| Lists the files in the current directory                                                                       	|
 | ls -l                      	| Lists files in 'long format'. Information such as exact file size, who owns the file, etc.                     	|
 | ls -a                      	| Lists all files AND files that are not typically displayed when using ls - such as files that begin with a '.' 	|
