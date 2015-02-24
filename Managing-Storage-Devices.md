@@ -1,4 +1,4 @@
-## What is Mounting and How to Install a Storage Device
+## What is Mounting and How to Install a Storage Device? ##
 Once you have connceted a device to the motherboard, the system will place the device in the /dev/ folder. If you would like to access that device, you must mount it to your system. Temporary mounted items usually reside in the /mnt/ directory.
 
 **Temporarily mounting drive:**	
@@ -30,5 +30,3 @@ https://help.ubuntu.com/community/AutomaticallyMountPartitions
 | fdisk                   	| Used to partition drives                                   	|
 | mke2fs -t ext4          	| Sets the file-system to ext4                               	|
 | mkswap                  	| Used to create the swap partition                          	|
-
-	
