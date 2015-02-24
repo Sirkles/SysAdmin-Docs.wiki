@@ -1,6 +1,7 @@
 ## Managing Groups and Users ##
 
-Group Commands
+### Group Commands ###
+
 | Command                     	| Explanation                                                                         	|
 |-----------------------------	|-------------------------------------------------------------------------------------	|
 | groups                      	| Without parameters, this command will list what groups the current user belongs to. 	|
