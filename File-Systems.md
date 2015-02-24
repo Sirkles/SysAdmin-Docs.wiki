@@ -7,10 +7,24 @@ A filesystem is the methods and data structures that an operating system uses to
 * Is not a separate file system, but is a characteristic of some filesystems.
 * Keeps track of changes that will be made to the hard disk in a journal, before committing them to a file system.
 
+### Seven types of files within Linux ###
 
-## Digging into Filesystems within linux ##
+* _To print the filetype of files: `ls -ld`_
 
-**In linux/unix, filesystems are divided into 5 blocks**
+| File Attribute 	| Definition             	|
+|----------------	|------------------------	|
+| [-]            	| Regular Files          	|
+| [d]            	| Directories            	|
+| [c]            	| Character device files 	|
+| [b]            	| Block device files     	|
+| [s]            	| Local Domain Sockets   	|
+| [p]            	| Named Pipes            	|
+| [l]            	| Symbolic Links         	|
+
+
+## Digging into Filesystems within Linux ##
+
+**In Linux/unix, filesystems are divided into 5 blocks**
 
 1. Boot Block - This contains bootloader information
 1. Super Block - This block tells the system where to find files
