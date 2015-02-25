@@ -1,4 +1,4 @@
-**_Most information provided on this page was provided by Professor Tim Johnson from the University of Kansas_**
+**_Most information on this page was provided by Professor Tim Johnson from the University of Kansas_**
 
 #Filesystems#
 A filesystem is the methods and data structures that an operating system uses to keep track of files on a disk or partition; that is, the way the files are organized on the disk. The word is also used to refer to a partition or disk that is used to store the files or the type of the filesystem.
