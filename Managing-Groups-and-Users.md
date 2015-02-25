@@ -25,3 +25,5 @@ In order to easily manage users, we recommend installing adduser. (_apt-get inst
 | usermod –a –G ‘groupname’ ‘username'               	| Adds an existing user to an existing group                                                                                                                                                                   	|                                                                                                                                               	|
 | passwd                                             	| A prompt will display allowing the user to change their  password.                                                                                                                                           	|
 | passwd 'Josh'                                      	| This will allow the current user to change the password of user Josh.                                                                                                                                        	|
+
+TODO: Discuss UMASK, Sticky Bits
